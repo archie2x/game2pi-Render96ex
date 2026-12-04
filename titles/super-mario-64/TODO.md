@@ -11,3 +11,11 @@
 - [ ] Replace the texture-precache loading bar (branch `feat/precache-loading-screen`) with the game2pi "2π" progress sweep from the boot splash
       (branding/plymouth-mockup.html, branding/render.html,
       scripts/build-plymouth-theme.py), so loading looks like the rest of game2pi.
+- [ ] Try sm64coopdx (coop-deluxe/sm64coopdx) as this title's runner. Render96ex
+      is quiet upstream (`tester` last changed 2024-12); sm64coopdx is active
+      and has DynOS. Its co-op is online only. Local co-op means running a
+      local server and two game windows on two screens, which labwc allows
+      and Cage did not. Check: arm64 build, Render96 models and HD textures,
+      which of our four fixes it still needs, controls. It would be a new
+      wrapper (game2pi-sm64coopdx); this folder would switch runners and keep
+      one menu entry.
