@@ -1,7 +1,7 @@
 # Super Mario 64: Render96ex, a native ARM64 PC port (not emulated).
 # Run by game2pi-launcher from inside this folder.
 #
-#   sm64.us.f3dex2e   the game, built by game2pi-render96ex (make build) from
+#   sm64.us.f3dex2e   the game, built by game2pi-Render96ex (make build) from
 #                     the US ROM; original/ keeps a copy (only needed to rebuild)
 #   res/              assets extracted from the ROM, plus Render96 HD textures
 #   dynos/            Render96 model packs (Mario, Luigi, Wario) and audio

@@ -1,4 +1,4 @@
-# game2pi-render96ex
+# game2pi-Render96ex
 
 Builds Super Mario 64 for game2pi, a Raspberry Pi 5 (8 GB, Raspberry Pi OS,
 arm64, AMD GPU over PCIe, desktop OpenGL) running Pegasus. The game is
